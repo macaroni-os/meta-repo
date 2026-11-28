@@ -23,7 +23,8 @@
     "php-kit",
     "lisp-scheme-kit",
     "python-build-tools-kit",
-    "ai-kit"
+    "ai-kit",
+    "forensics-kit"
   ],
   "kit_settings": {
     "ai-kit": {
@@ -57,6 +58,12 @@
       "type": "auto"
     },
     "editors-kit": {
+      "stability": {
+        "mark-v": "prime"
+      },
+      "type": "auto"
+    },
+    "forensics-kit": {
       "stability": {
         "mark-v": "prime"
       },
@@ -188,6 +195,9 @@
       "mark-v"
     ],
     "editors-kit": [
+      "mark-v"
+    ],
+    "forensics-kit": [
       "mark-v"
     ],
     "java-kit": [
