@@ -40,6 +40,7 @@ release:
     * [lisp-scheme-kit - {{ .Tag }}](https://github.com/macaroni-os/lisp-scheme-kit/releases/tag/{{ .Tag }})
     * [python-build-tools-kit - {{ .Tag }}](https://github.com/macaroni-os/python-build-tools-kit/releases/tag/{{ .Tag }})
     * [ai-kit - {{ .Tag }}](https://github.com/macaroni-os/ai-kit/releases/tag/{{ .Tag }})
+    * [forensics-kit - {{ .Tag }}](https://github.com/macaroni-os/forensics-kit/releases/tag/{{ .Tag }})
 
 
 changelog:
