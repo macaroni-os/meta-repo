@@ -9,7 +9,7 @@
   "mark-31": "851f66dc2480d2a877e29eacc3e2f4b7d112b429"
  },
  "core-kit": {
-  "mark-31": "a6f4401a682a938a0284e7f8a48cba651f4bd962"
+  "mark-31": "b3aa429208b6999657828fca636085c6440cabe8"
  },
  "core-server-kit": {
   "mark-31": "15847ffb253ac748f03dfc2985d2cbee390e5c9a"
@@ -42,7 +42,7 @@
   "mark-31": "739aa94caa1986ad6bea681575caac2893e0141c"
  },
  "lang-kit": {
-  "mark-31": "3f3156b34a21de2f336678040b114d4c1bf96a74"
+  "mark-31": "caff4b467a4b45b701d0a1145c3ac982d91c42e6"
  },
  "lisp-scheme-kit": {
   "mark-31": "1408b686accacba2a9ab9bfb86d512823e1b268e"
@@ -54,7 +54,7 @@
   "mark-31": "dd0d554f781e0ed84f5419346f50e43b9d1e95db"
  },
  "media-kit": {
-  "mark-31": "c11528c41c3f93d51841ee57bcec6d891a625d70"
+  "mark-31": "d1c6b9c70e015d7763d0d19f142c9eec77f6aa87"
  },
  "net-kit": {
   "mark-31": "01bb9f25c90b5df26f4e116a6ba701637127698b"
@@ -96,6 +96,6 @@
   "mark-31": "945addca3a1b45731c279a611db9f383f7ab0243"
  },
  "xorg-kit": {
-  "mark-31": "e63464eb648f81abcca7bb1cabe8051a1bfe6768"
+  "mark-31": "db63e2cd763fa6f8a07b882bc67434664fa60c25"
  }
 }
