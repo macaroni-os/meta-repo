@@ -1,6 +1,6 @@
 {
  "browser-kit": {
-  "mark-31": "5ff6c0a57aa451e63d1f656379f867e97454f9c1"
+  "mark-31": "651ae43528aa9430dae52f793cfcadc941f4c496"
  },
  "core-gl-kit": {
   "mark-31": "9d5f0e3931033a8d95e8545620679ef4aa311040"
@@ -9,16 +9,16 @@
   "mark-31": "851f66dc2480d2a877e29eacc3e2f4b7d112b429"
  },
  "core-kit": {
-  "mark-31": "1f4ffbbe4d4440f5e6756e04fefeef3241ae430b"
+  "mark-31": "fe9f10e943565f448ae98489d228b5ff2d3c3239"
  },
  "core-server-kit": {
-  "mark-31": "17134f91a52ae575c9979df33b4af8cbc438ca46"
+  "mark-31": "37e41ce1669a20f63be532e6b534a421ed27f9ba"
  },
  "desktop-kit": {
   "mark-31": "88a8a48dc0c66d3b6b7a1d3a2207ba7caa94c12c"
  },
  "dev-kit": {
-  "mark-31": "515a0bdb69839f0a52f4815871fb0984ae86f6ee"
+  "mark-31": "6f55528e08ae0575b4b1867bcc307f6649630acb"
  },
  "editors-kit": {
   "mark-31": "0df97cc515ed3d35c4fd701c10380714e24d7a08"
@@ -39,7 +39,7 @@
   "mark-31": "edd7dc82bfd5a29fd3a0a7483371a6eadf4c1951"
  },
  "kernel-kit": {
-  "mark-31": "c850f9d7fcd89d9c0296b23534f4f8eabf3c7e91"
+  "mark-31": "b93009563dcd65ced36fb1733927fc52ff448853"
  },
  "lang-kit": {
   "mark-31": "d49b6a9a643e4ec46af025a0da597804e514438c"
@@ -51,7 +51,7 @@
   "mark-31": "38b3f14c1f2249c21686db1d8df5cea1a7023b9a"
  },
  "mark-kit": {
-  "mark-31": "8a68ca2789de2f2fa0beb7668c17ff902c523db3"
+  "mark-31": "15b0bf9390ef6ddba602b9337a2e737b0b585d9a"
  },
  "media-kit": {
   "mark-31": "44b31816d2189c333b01c980924e2b2a57eb863f"
