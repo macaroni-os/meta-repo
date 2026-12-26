@@ -1,6 +1,6 @@
 {
  "ai-kit": {
-  "mark-iii": "b3b053287bf424e54c1b5c78897e597a11622014"
+  "mark-iii": "edd2404cb6b418f9905e0752a331433779342374"
  },
  "browser-kit": {
   "mark-iii": "22cb7c51bcee25d3a4d05f2384ce597de2dfbd86"
@@ -9,19 +9,19 @@
   "mark-iii": "5207acb95d3d8954f7f2a9fddd6c0a7665ccfa00"
  },
  "core-hw-kit": {
-  "mark-iii": "8ffce1ca6239c10ccdcf037abf219bbe38162eac"
+  "mark-iii": "82e0733bbe002f99b9d80a5aa4ccfaf8956e2776"
  },
  "core-kit": {
-  "mark-iii": "cd379d2df8154f8ca5eb9f8de3eae90b98adc05d"
+  "mark-iii": "c0045d77f95c5927ad7c72f512e5705994527f94"
  },
  "core-server-kit": {
-  "mark-iii": "03433b15da8429e373f4b5e27f5170184aa868cc"
+  "mark-iii": "0c6b7815aaacaf866c915d5fd8a4b9f8b501c1b2"
  },
  "desktop-kit": {
-  "mark-iii": "7d61a7bd06a6958cc21a6a9df49ca17de5865f0c"
+  "mark-iii": "0dd7cf812ed503fcc3a2416596d130c5d211002a"
  },
  "dev-kit": {
-  "mark-iii": "56932f7d74ea96a19fd1294a43698cacbea06837"
+  "mark-iii": "fb5b77022644ea22d32312b50c66b0a2b17211ee"
  },
  "editors-kit": {
   "mark-iii": "0f59b6f7193e226b696b9660753d1b96973c7fa5"
@@ -45,10 +45,10 @@
   "mark-iii": "7bb77c61782a3c2e0dcfe70c5298a263bd160342"
  },
  "kernel-kit": {
-  "mark-iii": "44ff3b1dd8f882d53c2ea32a3c1b6b9afde54b7d"
+  "mark-iii": "41b39423b4ef17a01d98d49ff062c5c9e77fe86d"
  },
  "lang-kit": {
-  "mark-iii": "ae2a61cb44188aec404dbd2fbff44e548ce77687"
+  "mark-iii": "064aee7fa96270a902670a92cb73c5d5d4ddc8a4"
  },
  "lisp-scheme-kit": {
   "mark-iii": "160c35060628271f0ade4f7f69a31a74b266e117"
@@ -63,7 +63,7 @@
   "mark-iii": "aac444c00f98bb2fec9c00a94d8218a80d5a0173"
  },
  "net-kit": {
-  "mark-iii": "d88f87878dbfa3fe4d44cfd7ea8cf16ee3ef063b"
+  "mark-iii": "f958c43a67429b020849bfa6b1af6d658ce63fdc"
  },
  "perl-kit": {
   "mark-iii": "904bd76a7258d2d7f14fc2b2352ad1cfd2b05cc3"
@@ -81,7 +81,7 @@
   "mark-iii": "24f1697e71ee8e28a95379698b68a2df9082d55f"
  },
  "python-modules-kit": {
-  "mark-iii": "01765ee7e849fdaccf519409979b1a38688daee4"
+  "mark-iii": "b0287b4b96586aa4841593ab65297ddbead8aeb8"
  },
  "qt-kit": {
   "mark-iii": "5e1af679319c81dba39c7801255ebbec8946d408"
@@ -93,7 +93,7 @@
   "mark-iii": "ceff167d830ad1fdad74cbd9aba57d3ffcd43751"
  },
  "security-kit": {
-  "mark-iii": "56598cce0107b3a2db1bb5232c3f207e9e0fe134"
+  "mark-iii": "1471d331bf50a3c0fbe9b66cc6ae2d77e0c473da"
  },
  "text-kit": {
   "mark-iii": "ca6b2c50f7435bb4de751a7af792a58a7f1a79b9"
@@ -102,6 +102,6 @@
   "mark-iii": "78fbdf54d032506535ee778176e10a0bca72786a"
  },
  "xorg-kit": {
-  "mark-iii": "73195f9897dda3838b6780f871e458c5508be088"
+  "mark-iii": "dc5410ef9ffb927780945e4682ed03345df3e5f8"
  }
 }
