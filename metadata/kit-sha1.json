@@ -9,10 +9,10 @@
   "mark-xl": "761810bef6079d29b10e45c11c7228895b9c73f0"
  },
  "core-server-kit": {
-  "mark-xl": "b54531303864fdde777418255214333ece0b9412"
+  "mark-xl": "31dee7869f307a0ba1eafaa781820b9829b03bd2"
  },
  "dev-kit": {
-  "mark-xl": "684d88dd54eb15f0ae4ecb1a02596ac6bbdb7877"
+  "mark-xl": "3508685ed676c6350ab57806decd701604073ba9"
  },
  "editors-kit": {
   "mark-xl": "51a06c96fa896e97df4d95619e13fccaddc0688b"
@@ -24,10 +24,10 @@
   "mark-xl": "aa22de014f285feaead2a217b4c952d8d07f621b"
  },
  "kernel-kit": {
-  "mark-xl": "67360422b0b1769c94d471bd8cfed29ce7cfb393"
+  "mark-xl": "c2fac0e174b1b777d164fcdac9618723a0665ac8"
  },
  "lang-kit": {
-  "mark-xl": "f379818d19389044d8f95b7af8f0e6cb26816511"
+  "mark-xl": "4a98332f7ec4260d29a1b08a0fa00a6d7cf1caf1"
  },
  "lisp-scheme-kit": {
   "mark-xl": "fa862193806ea12a358588676a950b8078493a75"
@@ -36,7 +36,7 @@
   "mark-xl": "27f8f35bd746174bfabc8d025763568f692377d6"
  },
  "mark-kit": {
-  "mark-xl": "ee27e86c693565b081d840ad9b46743814dbfd0a"
+  "mark-xl": "60e73de88793f0b3fc0e2d50170401127224df95"
  },
  "net-kit": {
   "mark-xl": "868f9e3e9d6169d32478b7dd1fc2db51351ca097"
