@@ -9,19 +9,19 @@
   "mark-iii": "5207acb95d3d8954f7f2a9fddd6c0a7665ccfa00"
  },
  "core-hw-kit": {
-  "mark-iii": "82e0733bbe002f99b9d80a5aa4ccfaf8956e2776"
+  "mark-iii": "9f1d0f0a742770875dcb9cc72b46b8fa44013914"
  },
  "core-kit": {
   "mark-iii": "005926b5a98851fc49506a687a7b2aa76cd77773"
  },
  "core-server-kit": {
-  "mark-iii": "0c6b7815aaacaf866c915d5fd8a4b9f8b501c1b2"
+  "mark-iii": "95aab5ec1f7e49980d518eec9633176c5ed936b3"
  },
  "desktop-kit": {
   "mark-iii": "0dd7cf812ed503fcc3a2416596d130c5d211002a"
  },
  "dev-kit": {
-  "mark-iii": "fb5b77022644ea22d32312b50c66b0a2b17211ee"
+  "mark-iii": "32cb28e0c474528dd0e4cf6e5799b18a365e53d4"
  },
  "editors-kit": {
   "mark-iii": "0f59b6f7193e226b696b9660753d1b96973c7fa5"
@@ -45,7 +45,7 @@
   "mark-iii": "7bb77c61782a3c2e0dcfe70c5298a263bd160342"
  },
  "kernel-kit": {
-  "mark-iii": "41b39423b4ef17a01d98d49ff062c5c9e77fe86d"
+  "mark-iii": "125c23bd5e171d3cc0dfa1947f8856c595108bee"
  },
  "lang-kit": {
   "mark-iii": "064aee7fa96270a902670a92cb73c5d5d4ddc8a4"
@@ -57,13 +57,13 @@
   "mark-iii": "4c369a2e81e8001915c2bcf64cee002685e525e1"
  },
  "mark-kit": {
-  "mark-iii": "493b0c5d0a42841bb1311a69c857536249dead9d"
+  "mark-iii": "69b90b5362de0dd9fdc656c3aef4f71eb64ef8eb"
  },
  "media-kit": {
   "mark-iii": "aac444c00f98bb2fec9c00a94d8218a80d5a0173"
  },
  "net-kit": {
-  "mark-iii": "f958c43a67429b020849bfa6b1af6d658ce63fdc"
+  "mark-iii": "ece7a4065c885df279b37b9de1415fe54f456b02"
  },
  "perl-kit": {
   "mark-iii": "904bd76a7258d2d7f14fc2b2352ad1cfd2b05cc3"
@@ -81,7 +81,7 @@
   "mark-iii": "24f1697e71ee8e28a95379698b68a2df9082d55f"
  },
  "python-modules-kit": {
-  "mark-iii": "b0287b4b96586aa4841593ab65297ddbead8aeb8"
+  "mark-iii": "5211663cf695872ade2508b0971c85229ce55c13"
  },
  "qt-kit": {
   "mark-iii": "5e1af679319c81dba39c7801255ebbec8946d408"
